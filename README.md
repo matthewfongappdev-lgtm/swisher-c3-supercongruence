@@ -4,7 +4,7 @@ Note: [PDF](paper/Fong-Swisher-C3.pdf), [LaTeX source](paper/Fong-Swisher-C3.tex
 
 **Source.** H. Swisher, *On the supercongruence conjectures of van Hamme*, Res. Math. Sci. 2 (2015), Art. 18, [arXiv:1504.01028](https://arxiv.org/abs/1504.01028), conjecture (C.3).
 
-Let S(m) = Σ_{k=0}^{m} (4k+1)·C(2k,k)⁴/256ᵏ. For every prime p > 3 and every r ≥ 1, S((pʳ−1)/2) ≡ p·S((pʳ⁻¹−1)/2) modulo p⁴ʳ (`P058.main_theorem`). The best earlier result we know of for all r is modulo p³ʳ (V. J. W. Guo, arXiv:1910.07551). The case r = 1 was already known, and the congruence fails for p = 3.
+Let S(m) = Σ_{k=0}^{m} (4k+1)·C(2k,k)⁴/256ᵏ. For every prime p > 3 and every r ≥ 1, S((pʳ−1)/2) ≡ p·S((pʳ⁻¹−1)/2) modulo p⁴ʳ (`P058.main_theorem`). The best earlier result we know of for all r is modulo p³ʳ (V. J. W. Guo, arXiv:1910.07551). The case r = 1 was already known (L. Long, 2011), and the congruence fails for p = 3.
 
 ## What is checked
 
