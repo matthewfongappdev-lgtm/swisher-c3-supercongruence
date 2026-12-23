@@ -8,7 +8,7 @@ Let S(m) = Σ_{k=0}^{m} (4k+1)·C(2k,k)⁴/256ᵏ. For every prime p > 3 and eve
 
 ## What is checked
 
-Every push runs [`.github/workflows/lean.yml`](.github/workflows/lean.yml), which builds `Problems/P058.lean` against a pinned Mathlib, confirms that the files contain no `sorry`, `admit`, `axiom`, `native_decide`, `implemented_by`, `unsafe` or `opaque`, checks that `P058.main_theorem` use only `propext`, `Classical.choice` and `Quot.sound`, and re-checks the compiled proofs with `leanchecker`.
+Every push runs [`.github/workflows/lean.yml`](.github/workflows/lean.yml), which builds `Problems/P058.lean` against a pinned Mathlib, confirms that the files contain no `sorry`, `admit`, `axiom`, `native_decide`, `implemented_by`, `unsafe` or `opaque`, checks that `P058.main_theorem` uses only `propext`, `Classical.choice` and `Quot.sound`, and re-checks the compiled proofs with `leanchecker`.
 
 ## Build it yourself
 
