@@ -188,6 +188,24 @@ a(m,k)=-(N-4k)\frac{N^3}{8k^3}A_N(k)^3B_N(k)=N\cdot\frac{(4k-N)N^2}{8k^3}A_N(k)^
 and summing over $k$ gives $U(m)=N+N\,T_N$.
 \end{proof}
 
+\begin{remark}\label{rem:whipple}
+\Cref{prop:identity} is also a consequence of a classical theorem, and we claim no novelty for it. Whipple's transformation
+\cite{Wh} states that
+\begin{multline*}
+\sum_{k=0}^{m}\frac{a+2k}{a}\,\frac{(a)_k(b)_k(c)_k(d)_k(e)_k(-m)_k}
+{k!\,(1+a-b)_k(1+a-c)_k(1+a-d)_k(1+a-e)_k(1+a+m)_k}\\
+=\frac{(1+a)_m(1+a-d-e)_m}{(1+a-d)_m(1+a-e)_m}\sum_{k=0}^{m}\frac{(1+a-b-c)_k(d)_k(e)_k(-m)_k}
+{k!\,(1+a-b)_k(1+a-c)_k(d+e-a-m)_k}.
+\end{multline*}
+For $a=b=c=d=\frac12$ and $e=m+\frac32$ the left side is $S(m)$. For $a=b=c=-\frac N2$ and $d=e=\frac12$ it is $U(m)/N$. In both
+cases the sum on the right is
+\[
+\sum_{k=0}^{m}\frac{(\hf)_k^2\,(m+\frac32)_k(-m)_k}{k!^3\,(\frac32)_k},
+\]
+and its prefactors are $(\frac32)_m^2/m!^2$ and $(\frac32)_m^2/(N\,m!^2)$ respectively. Hence $S(m)=U(m)$. We have not found the
+identity stated in this form elsewhere. Long \cite{Long} also used Whipple's transformation, with other parameters.
+\end{remark}
+
 \section{Harmonic sums over integers prime to \texorpdfstring{$p$}{p}}\label{sec:harmonic}
 
 For an integer $n\ge0$ and $d\in\{1,2\}$ let
@@ -366,7 +384,7 @@ The right side has valuation at least $r+3r=4r$.
 
 \begin{remark}
 The hypothesis $p>3$ enters only through \cref{lem:full}, where $3$ must be invertible modulo $p^a$.
-\Cref{prop:identity} holds for every odd $N$. We do not know whether that identity is already in the literature.
+\Cref{prop:identity} holds for every odd $N$.
 \end{remark}
 
 \begin{remark}
@@ -420,5 +438,7 @@ $p$-adic Functional Analysis (Nijmegen, 1996), Lecture Notes in Pure and Appl. M
 pp.~223--236.
 \bibitem{WH} C.~Wang and D.-W. Hu, \emph{Proof of some supercongruences concerning truncated hypergeometric series},
 \href{https://arxiv.org/abs/2010.13638}{arXiv:2010.13638}.
+\bibitem{Wh} F.~J.~W. Whipple, \emph{On well-poised series, generalized hypergeometric series having parameters in pairs, each pair
+with the same sum}, Proc. London Math. Soc. (2) \textbf{24} (1926), 247--263.
 \end{thebibliography}
 \end{document}
