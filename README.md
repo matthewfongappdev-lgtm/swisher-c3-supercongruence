@@ -1,6 +1,6 @@
 # A proof of Swisher's supercongruence (C.3)
 
-Lean 4 proof by Matthew Fong (Tonbridge School, Tonbridge, UK), December 2026.
+Note: [PDF](paper/Fong-Swisher-C3.pdf), [LaTeX source](paper/Fong-Swisher-C3.tex). Lean 4 proof by Matthew Fong (Tonbridge School, Tonbridge, UK), December 2026.
 
 **Source.** H. Swisher, *On the supercongruence conjectures of van Hamme*, Res. Math. Sci. 2 (2015), Art. 18, [arXiv:1504.01028](https://arxiv.org/abs/1504.01028), conjecture (C.3).
 
